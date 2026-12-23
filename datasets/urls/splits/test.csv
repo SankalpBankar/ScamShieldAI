@@ -1,0 +1,3 @@
+url,label,url_length,hostname_length,path_length,dot_count,hyphen_count,at_symbol_count,digit_count,has_ip_address,uses_https,has_suspicious_keyword
+http://verify-account.example.test/confirm,1,42,27,8,2,1,0,0,0,0,1
+https://www.google.com/search?q=python,0,38,14,7,2,0,0,0,0,1,0

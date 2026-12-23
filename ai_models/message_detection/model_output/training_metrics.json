@@ -1,0 +1,51 @@
+{
+  "model": "distilbert-base-uncased",
+  "device": "CUDA",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "training_rows": 3610,
+  "validation_rows": 774,
+  "test_rows": 774,
+  "epochs": 3,
+  "batch_size": 4,
+  "max_length": 128,
+  "validation_metrics": {
+    "eval_loss": 0.06266577541828156,
+    "eval_accuracy": 0.9870801033591732,
+    "eval_spam_precision": 0.967741935483871,
+    "eval_spam_recall": 0.9278350515463918,
+    "eval_spam_f1": 0.9473684210526315,
+    "eval_macro_f1": 0.9700023254011316,
+    "eval_balanced_accuracy": 0.9617018684615268,
+    "eval_runtime": 1.3552,
+    "eval_samples_per_second": 571.124,
+    "eval_steps_per_second": 143.15,
+    "epoch": 2.9966777408637872
+  },
+  "test_metrics": {
+    "test_loss": 0.02373981475830078,
+    "test_accuracy": 0.9935400516795866,
+    "test_spam_precision": 0.989247311827957,
+    "test_spam_recall": 0.9583333333333334,
+    "test_spam_f1": 0.9735449735449735,
+    "test_macro_f1": 0.9849328988401835,
+    "test_balanced_accuracy": 0.978429203539823,
+    "test_runtime": 1.1757,
+    "test_samples_per_second": 658.339,
+    "test_steps_per_second": 165.01,
+    "epoch": 2.9966777408637872
+  },
+  "test_confusion_matrix": [
+    [
+      677,
+      1
+    ],
+    [
+      4,
+      92
+    ]
+  ],
+  "label_meaning": {
+    "0": "LEGITIMATE",
+    "1": "SPAM"
+  }
+}

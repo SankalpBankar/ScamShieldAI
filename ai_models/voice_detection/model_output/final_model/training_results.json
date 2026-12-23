@@ -1,0 +1,52 @@
+{
+  "model": "distilbert-base-uncased",
+  "training_samples": 16000,
+  "validation_samples": 5000,
+  "training_scenarios": [
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "16",
+    "19",
+    "20",
+    "21",
+    "22",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29"
+  ],
+  "validation_scenarios": [
+    "1",
+    "15",
+    "17",
+    "18",
+    "23"
+  ],
+  "validation_metrics": {
+    "eval_loss": 0.9750574231147766,
+    "eval_accuracy": 0.8364,
+    "eval_scam_precision": 0.6526592252133946,
+    "eval_scam_recall": 0.774746687451286,
+    "eval_scam_f1": 0.7084818246614397,
+    "eval_runtime": 13.0545,
+    "eval_samples_per_second": 383.009,
+    "eval_steps_per_second": 95.752,
+    "epoch": 3.0
+  },
+  "confusion_matrix": [
+    [
+      3188,
+      529
+    ],
+    [
+      289,
+      994
+    ]
+  ],
+  "warning": "Synthetic dataset evaluation only. Independent real-world validation is required."
+}

@@ -1,0 +1,7 @@
+{
+    "validation_accuracy": 0.9972383405219226,
+    "validation_precision": 0.9996651038178165,
+    "validation_recall": 0.992931392931393,
+    "validation_f1": 0.9962868705411156,
+    "validation_roc_auc": 0.9979214877759575
+}
